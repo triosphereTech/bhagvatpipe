@@ -1,12 +1,51 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 
 import {
   HiOutlineArrowRight,
 } from "react-icons/hi2";
 
 const ContactFormSection = () => {
+  const [consent, setConsent] = useState(false);
+  const [status, setStatus] = useState("idle"); // idle | sending | success | error
+  const [result, setResult] = useState("");
+
+  const onSubmit = async (event) => {
+    event.preventDefault();
+    if (!consent || status === "sending") return;
+
+    const form = event.target;
+    const formData = new FormData(form);
+    formData.append("access_key", "e3310309-c32e-4694-9bd9-b81c1c8098df");
+    formData.append("subject", "New Inquiry from Bhagvat Pipe Website");
+    formData.append("from_name", "Bhagvat Pipe Website");
+
+    setStatus("sending");
+    setResult("");
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData,
+      });
+      const data = await response.json();
+
+      if (data.success) {
+        setStatus("success");
+        setResult("Thank you! Your inquiry has been sent. We will get back to you soon.");
+        form.reset();
+        setConsent(false);
+      } else {
+        setStatus("error");
+        setResult(data.message || "Something went wrong. Please try again.");
+      }
+    } catch {
+      setStatus("error");
+      setResult("Something went wrong. Please check your connection and try again.");
+    }
+  };
+
   return (
     <section className="w-full bg-linear-to-b from-white to-[#8a29660e] px-4 py-5 lg:py-5 overflow-hidden">
 
@@ -52,7 +91,7 @@ const ContactFormSection = () => {
 
             {/* Form */}
             {/* Form */}
-<form className="mt-8 space-y-4">
+<form onSubmit={onSubmit} className="mt-8 space-y-4">
 
   {/* First + Last Name */}
   <div className="grid sm:grid-cols-2 gap-4">
@@ -68,6 +107,8 @@ const ContactFormSection = () => {
 
       <input
         type="text"
+        name="first_name"
+        required
         placeholder="First name"
         className="w-full h-12 rounded-xl border border-black/10 px-4 text-[15px] text-black placeholder:text-black/30 outline-none focus:border-[#8a2967] transition-all duration-300"
       />
@@ -84,6 +125,7 @@ const ContactFormSection = () => {
 
       <input
         type="text"
+        name="last_name"
         placeholder="Last name"
         className="w-full h-12 rounded-xl border border-black/10 px-4 text-[15px] text-black placeholder:text-black/30 outline-none focus:border-[#8a2967] transition-all duration-300"
       />
@@ -103,7 +145,8 @@ const ContactFormSection = () => {
       </label>
 
       <input
-        type="text"
+        type="tel"
+        name="phone"
         placeholder="Phone number"
         className="w-full h-12 rounded-xl border border-black/10 px-4 text-[15px] text-black placeholder:text-black/30 outline-none focus:border-[#8a2967] transition-all duration-300"
       />
@@ -120,6 +163,8 @@ const ContactFormSection = () => {
 
       <input
         type="email"
+        name="email"
+        required
         placeholder="Email address"
         className="w-full h-12 rounded-xl border border-black/10 px-4 text-[15px] text-black placeholder:text-black/30 outline-none focus:border-[#8a2967] transition-all duration-300"
       />
@@ -137,6 +182,7 @@ const ContactFormSection = () => {
 
     <input
       type="text"
+      name="company"
       placeholder="Company name"
       className="w-full h-12 rounded-xl border border-black/10 px-4 text-[15px] text-black placeholder:text-black/30 outline-none focus:border-[#8a2967] transition-all duration-300"
     />
@@ -153,22 +199,53 @@ const ContactFormSection = () => {
 
     <textarea
       rows={3}
+      name="message"
+      required
       placeholder="Write your message..."
       className="w-full rounded-xl border border-black/10 px-4 py-3 text-[15px] text-black placeholder:text-black/30 outline-none resize-none focus:border-[#8a2967] transition-all duration-300"
     />
   </div>
 
+  {/* Consent */}
+  <label className="flex items-start gap-3 cursor-pointer select-none">
+
+    <input
+      type="checkbox"
+      name="consent"
+      required
+      checked={consent}
+      onChange={(e) => setConsent(e.target.checked)}
+      className="mt-0.5 h-4 w-4 shrink-0 cursor-pointer accent-[#8a2967]"
+    />
+
+    <span className="text-[13px] leading-relaxed text-black/60">
+      I agree to the processing of my personal data for the purpose of
+      responding to my enquiry.
+    </span>
+  </label>
+
   {/* Button */}
   <button
     type="submit"
-    className="group mt-1 h-12 px-6 rounded-full bg-[#8a2967] text-white text-sm font-medium flex items-center gap-3 hover:scale-[1.02] transition-all duration-300"
+    disabled={!consent || status === "sending"}
+    className="group mt-1 h-12 px-6 rounded-full bg-[#8a2967] text-white text-sm font-medium flex items-center gap-3 hover:scale-[1.02] transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100"
   >
 
-    Send Inquiry
+    {status === "sending" ? "Sending..." : "Send Inquiry"}
 
     <HiOutlineArrowRight className="text-base group-hover:translate-x-1 transition-all duration-300" />
 
   </button>
+
+  {/* Result message */}
+  {result && (
+    <p
+      role="status"
+      className={`text-[14px] ${status === "success" ? "text-green-700" : "text-red-600"}`}
+    >
+      {result}
+    </p>
+  )}
 </form>
           </div>
 
