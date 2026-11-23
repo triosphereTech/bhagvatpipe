@@ -5,6 +5,13 @@ import ProductHero from '@/components/products/ProductHero'
 import ProductHighlights from '@/components/products/ProductHighlights'
 import React from 'react'
 
+export const metadata = {
+  title: "Products",
+  description:
+    "Explore Bhagvat Pipe products: CPVC plumbing pipes, CPVC plain and brass fittings, and SWR ring and self-fit fittings.",
+  alternates: { canonical: "/products" },
+};
+
 function page() {
   return (
     <>
