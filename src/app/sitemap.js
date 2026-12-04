@@ -1,3 +1,4 @@
+export const dynamic = "force-static";
 import { blogs } from "@/data/blogs";
 
 const BASE_URL = "https://www.bhagvatpipe.com";
