@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 
-import ProductHeroImg from "../../../public/Images/products/allproducts.png";
+import ProductHeroImg from "../../../public/Images/products/allproducts.webp";
 
 const ProductHero = () => {
   return (

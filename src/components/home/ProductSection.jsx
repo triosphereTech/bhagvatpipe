@@ -3,10 +3,10 @@ import Image from "next/image";
 import Link from "next/link";
 import ProductCTAVideo from "./ProductCTAVideo";
 
-import CPVCImg from "../../../public/Images/home/cpvc.png";
-import UPVCImg from "../../../public/Images/home/Upvcpipe.png";
-import SWRImg from "../../../public/Images/home/Swrfittings.png";
-import FittingImg from "../../../public/Images/home/fitting.png";
+import CPVCImg from "../../../public/Images/home/cpvc.webp";
+import UPVCImg from "../../../public/Images/home/Upvcpipe.webp";
+import SWRImg from "../../../public/Images/home/Swrfittings.webp";
+import FittingImg from "../../../public/Images/home/fitting.webp";
 
 const products = [
   {

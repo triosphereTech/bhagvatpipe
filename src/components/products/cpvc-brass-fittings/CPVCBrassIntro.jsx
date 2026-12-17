@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 
-import CPVCBrassImg from "../../../../public/Images/home/cpvc.png";
+import CPVCBrassImg from "../../../../public/Images/home/cpvc.webp";
 
 const specifications = [
   "Brass Reinforced",

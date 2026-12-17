@@ -2,9 +2,9 @@ import React from "react";
 import Image from "next/image";
 import { HiOutlineArrowRight } from "react-icons/hi2";
 
-import CPVCImg from "../../../public/Images/home/cpvc.png";
-import UPVCImg from "../../../public/Images/home/upvc.png";
-import SWRImg from "../../../public/Images/home/fitting.png";
+import CPVCImg from "../../../public/Images/home/cpvc.webp";
+import UPVCImg from "../../../public/Images/home/upvc.webp";
+import SWRImg from "../../../public/Images/home/fitting.webp";
 
 const products = [
   {

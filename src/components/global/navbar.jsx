@@ -487,7 +487,7 @@ const Navbar = () => {
                 <div className="border-t border-black/10 pt-6 flex items-center justify-between">
                   <div>
                     <p className="text-sm text-black/40">Ahmedabad, India</p>
-                    <p className="text-sm font-medium mt-1">info@bhagvatpipes.com</p>
+                    <p className="text-sm font-medium mt-1">info@bhagvatpipe.com</p>
                   </div>
                   <div className="flex items-center gap-3">
 

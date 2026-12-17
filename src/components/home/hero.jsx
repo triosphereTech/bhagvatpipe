@@ -1,6 +1,6 @@
 import React from "react";
 import Image from "next/image";
-import HeroImg from "../../../public/Images/home/HeroN.png";
+import HeroImg from "../../../public/Images/home/HeroN.webp";
 import Link from "next/link";
 
 const Hero = () => {

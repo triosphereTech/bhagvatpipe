@@ -94,7 +94,7 @@ const IndiaPresence = () => {
             {/* Map Image */}
             <div className="relative z-10 w-full max-w-[850px]">
               <Image
-                src="/Images/about/BhagvatpipeMap.png"
+                src="/Images/about/BhagvatpipeMap.webp"
                 alt="Bhagvat Pipes Pan India Presence"
                 width={1340}
                 height={1340}

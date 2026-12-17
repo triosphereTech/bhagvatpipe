@@ -40,7 +40,7 @@ export const blogDetails = [
       },
       {
         type: "image",
-        src: "/Images/products/cpvc/plain/90d.png",
+        src: "/Images/products/cpvc/plain/90d.webp",
         alt: "CPVC fitting used in plumbing installation",
         caption: "Small fitting choices often decide how cleanly a plumbing line performs after handover.",
       },
@@ -111,7 +111,7 @@ export const blogDetails = [
       },
       {
         type: "image",
-        src: "/Images/products/upvc/ringfit/BEND875.png",
+        src: "/Images/products/upvc/ringfit/BEND875.webp",
         alt: "UPVC SWR bend fitting",
         caption: "Bends, tees, reducers, and access fittings should match the layout and maintenance needs of the line.",
       },
@@ -190,7 +190,7 @@ export const blogDetails = [
       },
       {
         type: "image",
-        src: "/Images/home/Upvcpipe.png",
+        src: "/Images/home/Upvcpipe.webp",
         alt: "UPVC pipes arranged for site installation",
         caption: "Planning support points before installation improves alignment and long-term stability.",
       },
@@ -243,7 +243,7 @@ export const blogDetails = [
       },
       {
         type: "image",
-        src: "/Images/products/cpvc/brass/Brass_MTA.png",
+        src: "/Images/products/cpvc/brass/Brass_MTA.webp",
         alt: "CPVC brass threaded fitting",
         caption: "Threaded transition fittings should feel precise, stable, and compatible with the connected fixture.",
       },

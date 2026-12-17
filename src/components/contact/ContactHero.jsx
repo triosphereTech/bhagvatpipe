@@ -15,7 +15,7 @@ const contactInfo = [
   {
     icon: <HiOutlineEnvelope />,
     title: "Email",
-    value: "info@bhagvatpipes.com",
+    value: "info@bhagvatpipe.com",
   },
   {
     icon: <HiOutlineMapPin />,

@@ -10,130 +10,130 @@ import {
 } from "react-icons/hi2";
 
 // Individual product image imports
-// import Img90D from "../../../../public/Images/products/cpvc/plain/90d.png";
-// import ImgTee from "../../../../public/Images/products/cpvc/plain/Tee.jpeg";
-// import ImgMTA from "../../../../public/Images/products/cpvc/plain/MTA.jpeg";
-// import ImgFTA from "../../../../public/Images/products/cpvc/plain/FTA.jpeg";
-// import ImgCoupler from "../../../../public/Images/products/cpvc/plain/Coupler.jpeg";
-// import ImgEndCap from "../../../../public/Images/products/cpvc/plain/EndCap.jpeg";
-// import ImgUnion from "../../../../public/Images/products/cpvc/plain/Union.jpeg";
-// import Img45D from "../../../../public/Images/products/cpvc/plain/45D.jpeg";
-// import ImgReducerTee from "../../../../public/Images/products/cpvc/plain/REDUCERTEE.png";
-// import ImgBallValve from "../../../../public/Images/products/cpvc/plain/BALLVALVE.jpeg";
-// import ImgReducerCoupler from "../../../../public/Images/products/cpvc/plain/REDUCERCOUPLER.jpeg";
-// import ImgReducerBush from "../../../../public/Images/products/cpvc/plain/REDUCERBUSH.jpeg";
-// import Img3In1WallMixer from "../../../../public/Images/products/cpvc/plain/3IN1WALLMIXER.png";
-// import ImgConcealedValve from "../../../../public/Images/products/cpvc/plain/CONCEALEDVALVE.png";
-// import ImgCPVCSolvent from "../../../../public/Images/products/cpvc/plain/CPVCSOLVENT.png";
-// import ImgCrossTee from "../../../../public/Images/products/cpvc/plain/CROSSTEE.png";
-// import ImgEndPlug from "../../../../public/Images/products/cpvc/plain/ENDPLUG.png";
-// import ImgNRV from "../../../../public/Images/products/cpvc/plain/NRV.png";
-// import ImgPipeClamp from "../../../../public/Images/products/cpvc/plain/PIPECLAMP.jpeg";
-// import ImgReducerElbow from "../../../../public/Images/products/cpvc/plain/REDUCER90ELBOW.png";
-// import ImgSocketThreadedNipple from "../../../../public/Images/products/cpvc/plain/SOCKETTANKNIPPLE.png";
-// import ImgStepOverBend from "../../../../public/Images/products/cpvc/plain/STEPOVERBEND.png";
+// import Img90D from "../../../../public/Images/products/cpvc/plain/90d.webp";
+// import ImgTee from "../../../../public/Images/products/cpvc/plain/Tee.webp";
+// import ImgMTA from "../../../../public/Images/products/cpvc/plain/MTA.webp";
+// import ImgFTA from "../../../../public/Images/products/cpvc/plain/FTA.webp";
+// import ImgCoupler from "../../../../public/Images/products/cpvc/plain/Coupler.webp";
+// import ImgEndCap from "../../../../public/Images/products/cpvc/plain/EndCap.webp";
+// import ImgUnion from "../../../../public/Images/products/cpvc/plain/Union.webp";
+// import Img45D from "../../../../public/Images/products/cpvc/plain/45D.webp";
+// import ImgReducerTee from "../../../../public/Images/products/cpvc/plain/REDUCERTEE.webp";
+// import ImgBallValve from "../../../../public/Images/products/cpvc/plain/BALLVALVE.webp";
+// import ImgReducerCoupler from "../../../../public/Images/products/cpvc/plain/REDUCERCOUPLER.webp";
+// import ImgReducerBush from "../../../../public/Images/products/cpvc/plain/REDUCERBUSH.webp";
+// import Img3In1WallMixer from "../../../../public/Images/products/cpvc/plain/3IN1WALLMIXER.webp";
+// import ImgConcealedValve from "../../../../public/Images/products/cpvc/plain/CONCEALEDVALVE.webp";
+// import ImgCPVCSolvent from "../../../../public/Images/products/cpvc/plain/CPVCSOLVENT.webp";
+// import ImgCrossTee from "../../../../public/Images/products/cpvc/plain/CROSSTEE.webp";
+// import ImgEndPlug from "../../../../public/Images/products/cpvc/plain/ENDPLUG.webp";
+// import ImgNRV from "../../../../public/Images/products/cpvc/plain/NRV.webp";
+// import ImgPipeClamp from "../../../../public/Images/products/cpvc/plain/PIPECLAMP.webp";
+// import ImgReducerElbow from "../../../../public/Images/products/cpvc/plain/REDUCER90ELBOW.webp";
+// import ImgSocketThreadedNipple from "../../../../public/Images/products/cpvc/plain/SOCKETTANKNIPPLE.webp";
+// import ImgStepOverBend from "../../../../public/Images/products/cpvc/plain/STEPOVERBEND.webp";
 
 const products = 
 [
   {
     "title": "90° Elbow",
     "desc": "Changes pipeline direction by 90° while maintaining smooth water flow.",
-    "img": "/Images/products/cpvc/plain/90d.png"
+    "img": "/Images/products/cpvc/plain/90d.webp"
   },
   {
     "title": "Tee",
     "desc": "Three-way fitting for distributing water flow in multiple directions.",
-    "img": "/Images/products/cpvc/plain/Tee.jpeg"
+    "img": "/Images/products/cpvc/plain/Tee.webp"
   },
   {
     "title": "M.T.A.",
     "desc": "Connects C-PVC pipes with threaded metal or plastic fittings.",
-    "img": "/Images/products/cpvc/plain/MTA.jpeg"
+    "img": "/Images/products/cpvc/plain/MTA.webp"
   },
   {
     "title": "F.T.A.",
     "desc": "Provides secure connection with male-threaded fittings.",
-    "img": "/Images/products/cpvc/plain/FTA.jpeg"
+    "img": "/Images/products/cpvc/plain/FTA.webp"
   },
   {
     "title": "Coupler",
     "desc": "Used for joining two C-PVC pipes in a straight pipeline.",
-    "img": "/Images/products/cpvc/plain/Coupler.jpeg"
+    "img": "/Images/products/cpvc/plain/Coupler.webp"
   },
   {
     "title": "End Cap",
     "desc": "Seals the pipe end securely to prevent water leakage.",
-    "img": "/Images/products/cpvc/plain/EndCap.jpeg"
+    "img": "/Images/products/cpvc/plain/EndCap.webp"
   },
   {
     "title": "Union",
     "desc": "Allows easy connection and disconnection without cutting pipes.",
-    "img": "/Images/products/cpvc/plain/Union.jpeg"
+    "img": "/Images/products/cpvc/plain/Union.webp"
   },
   {
     "title": "45 Degree Elbow",
     "desc": "Redirects pipeline flow at a 45° angle for smoother transitions.",
-    "img": "/Images/products/cpvc/plain/45D.jpeg"
+    "img": "/Images/products/cpvc/plain/45D.webp"
   },
   {
     "title": "Reducer Tee",
     "desc": "Connects pipes of different diameters with three-way flow.",
-    "img": "/Images/products/cpvc/plain/REDUCERTEE.png"
+    "img": "/Images/products/cpvc/plain/REDUCERTEE.webp"
   },
   {
     "title": "Ball Valve",
     "desc": "Controls water flow efficiently with reliable shut-off operation.",
-    "img": "/Images/products/cpvc/plain/BALLVALVE.jpeg"
+    "img": "/Images/products/cpvc/plain/BALLVALVE.webp"
   },
   {
     "title": "C-PVC Solvent Cement",
     "desc": "High-strength solvent cement for permanent and leak-proof C-PVC pipe joints.",
-    "img": "/Images/products/cpvc/plain/CPVCSOLVENT.png"
+    "img": "/Images/products/cpvc/plain/CPVCSOLVENT.webp"
   },
   {
     "title": "Cross Tee",
     "desc": "Four-way fitting used to distribute water flow in multiple directions.",
-    "img": "/Images/products/cpvc/plain/CrossTee.jpeg"
+    "img": "/Images/products/cpvc/plain/CrossTee.webp"
   },
      {
     "title": "Reducer Coupler",
     "desc": "Joins different pipe sizes while maintaining smooth flow.",
-    "img": "/Images/products/cpvc/plain/ReducerCoupler.jpeg"
+    "img": "/Images/products/cpvc/plain/ReducerCoupler.webp"
   },
   {
     "title": "Reducer Bush",
     "desc": "Ensures seamless transition between varying pipe diameters.",
-    "img": "/Images/products/cpvc/plain/REDUCERBUSH.jpeg"
+    "img": "/Images/products/cpvc/plain/REDUCERBUSH.webp"
   },
   {
     "title": "End Plug",
     "desc": "Closes internally threaded fittings securely to prevent leakage.",
-    "img": "/Images/products/cpvc/plain/ENDPLUG.png"
+    "img": "/Images/products/cpvc/plain/ENDPLUG.webp"
   },
   {
     "title": "Non Return Valve (NRV)",
     "desc": "Prevents reverse water flow, ensuring one-way movement through the pipeline.",
-    "img": "/Images/products/cpvc/plain/NRV.png"
+    "img": "/Images/products/cpvc/plain/NRV.webp"
   },
   {
     "title": "Pipe Clamp",
     "desc": "Supports and secures C-PVC pipes firmly to walls and ceilings.",
-    "img": "/Images/products/cpvc/plain/PIPECLAMP.jpeg"
+    "img": "/Images/products/cpvc/plain/PIPECLAMP.webp"
   },
   {
     "title": "Reducer Elbow",
     "desc": "Combines a 90° bend with pipe size reduction in a single fitting.",
-    "img": "/Images/products/cpvc/plain/REDUCER90ELBOW.png"
+    "img": "/Images/products/cpvc/plain/REDUCER90ELBOW.webp"
   },
   {
     "title": "Socket Threaded Nipple",
     "desc": "Provides a secure transition between solvent-weld and threaded pipe connections.",
-    "img": "/Images/products/cpvc/plain/SOCKETTANKNIPPLE.png"
+    "img": "/Images/products/cpvc/plain/SOCKETTANKNIPPLE.webp"
   },
   {
     "title": "Step Over Bend",
     "desc": "Allows the pipeline to bypass obstacles while maintaining uninterrupted flow.",
-    "img": "/Images/products/cpvc/plain/STEPOVERBEND.png"
+    "img": "/Images/products/cpvc/plain/STEPOVERBEND.webp"
   }
 ];
 

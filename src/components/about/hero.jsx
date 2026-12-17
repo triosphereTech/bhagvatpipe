@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 
-import AboutImg from "../../../public/Images/about/heroab.png";
+import AboutImg from "../../../public/Images/about/heroab.webp";
 
 const AboutHero = () => {
   return (

@@ -10,18 +10,18 @@ import {
 } from "react-icons/hi2";
 
 // SWR Ring Fit Images
-import ImgBend875 from "../../../../public/Images/products/upvc/ringfit/BEND875.png";
-import ImgCoupler from "../../../../public/Images/products/upvc/ringfit/COUPLER.png";
-import ImgDoorBend875 from "../../../../public/Images/products/upvc/ringfit/DOORBEND875.png";
-import ImgDoorSingleTee from "../../../../public/Images/products/upvc/ringfit/DOORSINGLETEE.png";
-import ImgDoorSingleY from "../../../../public/Images/products/upvc/ringfit/DOORSINGLEY.png";
-import ImgDoubleTee4Way from "../../../../public/Images/products/upvc/ringfit/DOUBLETEE4WAY.png";
-import ImgReducer from "../../../../public/Images/products/upvc/ringfit/REDUCER.png";
-import ImgReducerDoorTee from "../../../../public/Images/products/upvc/ringfit/REDUCERDOORTEE.png";
-import ImgReducerTee from "../../../../public/Images/products/upvc/ringfit/REDUCERTEE.png";
-import ImgShoeBend45 from "../../../../public/Images/products/upvc/ringfit/SHOEBEND45.png";
-import ImgSingleTee from "../../../../public/Images/products/upvc/ringfit/SINGLETEE.png";
-import ImgSingleY from "../../../../public/Images/products/upvc/ringfit/SINGLEY.png";
+import ImgBend875 from "../../../../public/Images/products/upvc/ringfit/BEND875.webp";
+import ImgCoupler from "../../../../public/Images/products/upvc/ringfit/COUPLER.webp";
+import ImgDoorBend875 from "../../../../public/Images/products/upvc/ringfit/DOORBEND875.webp";
+import ImgDoorSingleTee from "../../../../public/Images/products/upvc/ringfit/DOORSINGLETEE.webp";
+import ImgDoorSingleY from "../../../../public/Images/products/upvc/ringfit/DOORSINGLEY.webp";
+import ImgDoubleTee4Way from "../../../../public/Images/products/upvc/ringfit/DOUBLETEE4WAY.webp";
+import ImgReducer from "../../../../public/Images/products/upvc/ringfit/REDUCER.webp";
+import ImgReducerDoorTee from "../../../../public/Images/products/upvc/ringfit/REDUCERDOORTEE.webp";
+import ImgReducerTee from "../../../../public/Images/products/upvc/ringfit/REDUCERTEE.webp";
+import ImgShoeBend45 from "../../../../public/Images/products/upvc/ringfit/SHOEBEND45.webp";
+import ImgSingleTee from "../../../../public/Images/products/upvc/ringfit/SINGLETEE.webp";
+import ImgSingleY from "../../../../public/Images/products/upvc/ringfit/SINGLEY.webp";
 
 const products = [
   {

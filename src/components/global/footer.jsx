@@ -192,7 +192,7 @@ const Footer = () => {
 
                     <h4 className="text-base sm:text-lg font-medium text-white break-all">
 
-                      info@bhagvatpipes.com
+                      info@bhagvatpipe.com
 
                     </h4>
                   </div>

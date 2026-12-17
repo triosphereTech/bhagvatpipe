@@ -1,8 +1,8 @@
 import React from "react";
 import Image from "next/image";
 
-import SDR11Img from "../../../../public/Images/home/cpvc.png";
-import SDR135Img from "../../../../public/Images/home/cpvc.png";
+import SDR11Img from "../../../../public/Images/home/cpvc.webp";
+import SDR135Img from "../../../../public/Images/home/cpvc.webp";
 
 import {
   HiOutlineArrowRight,

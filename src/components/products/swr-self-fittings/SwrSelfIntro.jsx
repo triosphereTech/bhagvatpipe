@@ -1,7 +1,7 @@
 import React from 'react'
 import { HiOutlineArrowRight } from "react-icons/hi2";
 import Image from 'next/image'
-import HeroImg from "@/../public/Images/products/swr_self_fit.png"
+import HeroImg from "@/../public/Images/products/swr_self_fit.webp"
 import Link from 'next/link';
 
 const SwrSelfIntro = () => {

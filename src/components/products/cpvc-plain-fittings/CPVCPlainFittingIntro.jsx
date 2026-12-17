@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 
-import CPVCPipeImg from "../../../../public/Images/home/cpvc.png";
+import CPVCPipeImg from "../../../../public/Images/home/cpvc.webp";
 
 const specifications = [
   "Leak-Proof Joints",

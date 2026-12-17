@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 
-import ProductCTAImg from "../../../public/Images/home/fitting.png";
+import ProductCTAImg from "../../../public/Images/home/fitting.webp";
 
 import {
   HiOutlineArrowRight,

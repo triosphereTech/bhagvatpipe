@@ -1,6 +1,7 @@
 import "./globals.css";
 import Navbar from "@/components/global/navbar";
 import Footer from "@/components/global/footer";
+import BluginWidget from "@/components/BluginWidget";
 
 export const metadata = {
   metadataBase: new URL("https://www.bhagvatpipe.com"),
@@ -104,6 +105,7 @@ export default function RootLayout({ children }) {
         <Navbar />
         {children}
         <Footer />
+        <BluginWidget />
       </body>
     </html>
   );

@@ -10,23 +10,23 @@ import {
 } from "react-icons/hi2";
 
 // SWR Self Fit Images
-import ImgBend875 from "../../../../public/Images/products/upvc/selffit/BEND875.png";
-import ImgClaimp from "../../../../public/Images/products/upvc/selffit/CLAIMP.png";
-import ImgCoupler from "../../../../public/Images/products/upvc/selffit/COUPLER.png";
-import ImgDoorBend from "../../../../public/Images/products/upvc/selffit/DOORBEND.png";
-import ImgDoorSingleTee from "../../../../public/Images/products/upvc/selffit/DOORSINGLETEE.png";
-import ImgDoorSingleY from "../../../../public/Images/products/upvc/selffit/DOORSINGLEY.png";
-import ImgDoubleTee4Way from "../../../../public/Images/products/upvc/selffit/DOUBLETEE4WAY.png";
-import ImgEndCap from "../../../../public/Images/products/upvc/selffit/ENDCAP.png";
-import ImgNaniTrap from "../../../../public/Images/products/upvc/selffit/NANITRAP.png";
-import ImgPTrap from "../../../../public/Images/products/upvc/selffit/PTRAP.png";
-import ImgReducer from "../../../../public/Images/products/upvc/selffit/REDUCER.png";
-import ImgReducerTee from "../../../../public/Images/products/upvc/selffit/REDUCERTEE.png";
-import ImgShoeBend from "../../../../public/Images/products/upvc/selffit/SHOEBEND.png";
-import ImgSingleTee from "../../../../public/Images/products/upvc/selffit/SINGLETEE.png";
-import ImgSingleY from "../../../../public/Images/products/upvc/selffit/SINGLEY.png";
-import ImgDoorCap from "../../../../public/Images/products/upvc/ringfit/DOORCAP.png";
-import ImgVentCowl from "../../../../public/Images/products/upvc/ringfit/VENTCOWL.png";
+import ImgBend875 from "../../../../public/Images/products/upvc/selffit/BEND875.webp";
+import ImgClaimp from "../../../../public/Images/products/upvc/selffit/CLAIMP.webp";
+import ImgCoupler from "../../../../public/Images/products/upvc/selffit/COUPLER.webp";
+import ImgDoorBend from "../../../../public/Images/products/upvc/selffit/DOORBEND.webp";
+import ImgDoorSingleTee from "../../../../public/Images/products/upvc/selffit/DOORSINGLETEE.webp";
+import ImgDoorSingleY from "../../../../public/Images/products/upvc/selffit/DOORSINGLEY.webp";
+import ImgDoubleTee4Way from "../../../../public/Images/products/upvc/selffit/DOUBLETEE4WAY.webp";
+import ImgEndCap from "../../../../public/Images/products/upvc/selffit/ENDCAP.webp";
+import ImgNaniTrap from "../../../../public/Images/products/upvc/selffit/NANITRAP.webp";
+import ImgPTrap from "../../../../public/Images/products/upvc/selffit/PTRAP.webp";
+import ImgReducer from "../../../../public/Images/products/upvc/selffit/REDUCER.webp";
+import ImgReducerTee from "../../../../public/Images/products/upvc/selffit/REDUCERTEE.webp";
+import ImgShoeBend from "../../../../public/Images/products/upvc/selffit/SHOEBEND.webp";
+import ImgSingleTee from "../../../../public/Images/products/upvc/selffit/SINGLETEE.webp";
+import ImgSingleY from "../../../../public/Images/products/upvc/selffit/SINGLEY.webp";
+import ImgDoorCap from "../../../../public/Images/products/upvc/ringfit/DOORCAP.webp";
+import ImgVentCowl from "../../../../public/Images/products/upvc/ringfit/VENTCOWL.webp";
 
 const products = [
   {

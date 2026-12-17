@@ -9,10 +9,10 @@ import {
   HiOutlineBars3,
 } from "react-icons/hi2";
 
-import ImgBrassElbow from "../../../../public/Images/products/cpvc/brass/Brass_Elbow.jpeg";
-import ImgBrassFit from "../../../../public/Images/products/cpvc/brass/Brass_Fit.png";
-import ImgBrassFTA from "../../../../public/Images/products/cpvc/brass/Brass_FTA.png";
-import ImgBrassMTA from "../../../../public/Images/products/cpvc/brass/Brass_MTA.png";
+import ImgBrassElbow from "../../../../public/Images/products/cpvc/brass/Brass_Elbow.webp";
+import ImgBrassFit from "../../../../public/Images/products/cpvc/brass/Brass_Fit.webp";
+import ImgBrassFTA from "../../../../public/Images/products/cpvc/brass/Brass_FTA.webp";
+import ImgBrassMTA from "../../../../public/Images/products/cpvc/brass/Brass_MTA.webp";
 
 const products = [
   {
@@ -38,12 +38,12 @@ const products = [
   {
     "title": "3 in 1 Wall Mixer",
     "desc": "Special fitting designed for wall mixer installations with multiple outlet connections.",
-    "img": "/Images/products/cpvc/plain/3IN1WALLMIXER.png"
+    "img": "/Images/products/cpvc/plain/3IN1WALLMIXER.webp"
   },
   {
     "title": "Concealed Valve",
     "desc": "Controls water flow with a concealed installation for a clean and modern finish.",
-    "img": "/Images/products/cpvc/plain/CONCEALEDVALVE.png"
+    "img": "/Images/products/cpvc/plain/CONCEALEDVALVE.webp"
   },
   // {
   //   title: "C-PVC Concealed Valve",

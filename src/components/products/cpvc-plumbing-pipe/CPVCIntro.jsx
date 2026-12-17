@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 
-import CPVCPipeImg from "../../../../public/Images/products/one/hero.png";
+import CPVCPipeImg from "../../../../public/Images/products/one/hero.webp";
 
 const specifications = [
   "IS 15778",

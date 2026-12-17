@@ -1,9 +1,9 @@
 import React from "react";
 import Image from "next/image";
 
-import ResidentialImg from "../../../public/Images/home/cpvc.png";
-import IndustrialImg from "../../../public/Images/home/cpvc.png";
-import DrainageImg from "../../../public/Images/home/cardbg.png";
+import ResidentialImg from "../../../public/Images/home/cpvc.webp";
+import IndustrialImg from "../../../public/Images/home/cpvc.webp";
+import DrainageImg from "../../../public/Images/home/cardbg.webp";
 
 const ApplicationsSection = () => {
   return (

@@ -1,8 +1,8 @@
 import React from "react";
 import Image from "next/image";
 
-import FactoryImg from "../../../public/Images/home/factory.png";
-import Pipes from "../../../public/Images/home/Pipes.png";
+import FactoryImg from "../../../public/Images/home/factory.webp";
+import Pipes from "../../../public/Images/home/Pipes.webp";
 // import Broucher from "../../../public/Doc/Bhagvat.pdf";
 import Link from "next/link";
 
@@ -126,27 +126,21 @@ const WhyBhagvat = () => {
   {/* Content */}
   <div className="relative z-10 flex flex-col h-full">
 
-    {/* Top Content */}
-    <div className="px-5 py-8 lg:px-10 lg:py-10">
-
-     
-
+    {/* Factory Image — full width, flush to top, fades to white */}
+    <div className="relative w-full aspect-[1511/1041]">
+      <Image
+        src={FactoryImg}
+        alt="Bhagvat Manufacturing Factory"
+        fill
+        priority
+        sizes="(min-width: 1024px) 50vw, 100vw"
+        className="object-cover object-center"
+      />
+      <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-b from-transparent via-white/70 to-white" />
     </div>
 
     {/* IMAGE AREA */}
     <div className="relative flex-1 flex flex-col items-center justify-center px-6">
-
-      
-
-      {/* Factory Image */}
-      <div className="relative z-10 w-full rounded-xl max-w-[650px] h-[250px] sm:h-[280px]">
-        <Image
-          src={FactoryImg}
-          alt="Bhagvat Manufacturing Factory"
-          fill
-          className="object-contain object-center"
-        />
-      </div>
 
       {/* Pipes Image */}
       <div className="relative mt-20 z-10 w-full max-w-[650px] h-[250px] sm:h-[280px] -mt-10">
